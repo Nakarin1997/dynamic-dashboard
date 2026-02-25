@@ -138,6 +138,6 @@ dynamic-dashboard/
 
 ---
 
-## 📝 License
+## 👤 Author
 
-MIT
+**Nakarin1997** — [GitHub](https://github.com/Nakarin1997)
